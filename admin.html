@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Editor</title>
+  <link rel="stylesheet" href="admin.css" />
+</head>
+<body>
+  <main class="admin-wrap">
+    <h1>Admin Editor</h1>
+    <p>Edit the live content below, then publish it.</p>
+
+    <form id="adminForm" class="admin-form">
+      <label>Eyebrow
+        <input type="text" id="eyebrowInput" />
+      </label>
+
+      <label>Headline
+        <input type="text" id="headlineInput" />
+      </label>
+
+      <label>Subheadline
+        <textarea id="subheadlineInput" rows="4"></textarea>
+      </label>
+
+      <label>Footer text
+        <input type="text" id="footerTextInput" />
+      </label>
+
+      <label>Preview image URL
+        <input type="text" id="previewImageInput" />
+      </label>
+
+      <div class="actions">
+        <button type="button" id="loadBtn">Load Current</button>
+        <button type="submit">Publish</button>
+      </div>
+    </form>
+
+    <pre id="status"></pre>
+  </main>
+
+  <script src="admin.js"></script>
+</body>
+</html>
