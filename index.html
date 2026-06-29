@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digital Flowers</title>
+  <meta name="description" content="Send beautiful digital flowers instantly." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav class="nav">
+      <div class="brand">Digital Flowers</div>
+      <a class="nav-link" href="#send">Send Flowers</a>
+    </nav>
+
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow" id="eyebrow">POV: You forgot to buy a gift again.</p>
+        <h1 id="headline">Send a beautiful flower instantly.</h1>
+        <p id="subheadline">
+          Make someone’s day bloom — without waiting for delivery.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#send">Send Now</a>
+          <a class="btn btn-secondary" href="#how-it-works">How It Works</a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <video id="heroVideo" autoplay muted loop playsinline poster="assets/hero-image.jpg">
+          <source src="assets/flower.mp4" type="video/mp4" />
+        </video>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="features" id="how-it-works">
+      <div class="section-heading">
+        <h2>How it works</h2>
+        <p>Choose, customize, and send in seconds.</p>
+      </div>
+
+      <div class="grid">
+        <article class="card">
+          <h3>Pick a flower</h3>
+          <p>Select from elegant digital bouquets and animated designs.</p>
+        </article>
+        <article class="card">
+          <h3>Add your message</h3>
+          <p>Write a personal note to make it feel special.</p>
+        </article>
+        <article class="card">
+          <h3>Send instantly</h3>
+          <p>Share via link, message, or email in one click.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="send" id="send">
+      <div class="section-heading">
+        <h2>Send a digital bouquet</h2>
+        <p>Instant, thoughtful, and always available.</p>
+      </div>
+
+      <div class="send-card">
+        <div class="flower-preview">
+          <img id="flowerImage" src="assets/hero-image.jpg" alt="Flower preview" />
+        </div>
+
+        <form class="gift-form" id="giftForm">
+          <label>
+            Recipient name
+            <input type="text" id="recipient" placeholder="Enter name" />
+          </label>
+
+          <label>
+            Your message
+            <textarea id="message" rows="4" placeholder="Write something sweet..."></textarea>
+          </label>
+
+          <button class="btn btn-primary" type="submit">Preview Gift</button>
+          <p class="result" id="result"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p id="footerText">Made with love for every special moment.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
